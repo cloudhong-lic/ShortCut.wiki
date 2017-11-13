@@ -1,3 +1,3 @@
 Welcome to the ShortCut wiki!
 
-[My folder](file:///C://Utils//ShortCut//ShortCuts)
+[My folder](\C:\Utils\ShortCut\ShortCuts)
